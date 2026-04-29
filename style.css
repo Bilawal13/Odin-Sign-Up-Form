@@ -1,0 +1,187 @@
+ @font-face {
+     font-family: 'Norse';
+     src: url('Norsebold.otf');
+
+
+ }
+
+ @font-face {
+     font-family: 'Norse_low';
+     src: url('Norse.otf');
+
+
+ }
+
+
+
+
+ div.main_class {
+     background-color: gray;
+     height: 919px;
+     width: 1300px;
+     align-self: center;
+     margin: auto;
+     display: flex;
+ }
+
+ div.background {
+     background-color: black;
+     height: 919px;
+     width: 500px;
+     object-fit: cover;
+     align-items: center;
+     display: flex;
+ }
+
+ div.signup_form {
+
+     height: 919px;
+     width: 800px;
+
+
+
+     justify-content: center;
+     align-items: center;
+     overflow: hidden;
+ }
+
+
+ .back_image {
+     position: relative;
+     height: 100%;
+     font-family: 'Norse_low';
+ }
+
+ .bottom_paragraph {
+     position: absolute;
+     bottom: 10px;
+     /* distance from bottom */
+     left: 150px;
+     /* optional */
+     color: white;
+     /* so it's visible on image */
+     margin: 0;
+
+ }
+
+ div.overlay {
+     position: absolute;
+     background-color: rgba(0, 0, 0, 0.5);
+     top: 200px;
+     left: 0;
+     width: 100%;
+     height: 150px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     color: white;
+     font-size: 2rem;
+     font-family: 'Norse';
+     font-size: 80px;
+
+ }
+
+
+ body {
+     margin: 0;
+     padding: 0;
+     background-color: gray;
+ }
+
+ :root {
+     --header: 319px;
+     --footer: 300px;
+     --main: 319px;
+ }
+
+
+ #header {
+     height: var(--header);
+     background: whitesmoke;
+ }
+
+ #mainContent {
+     height: var(--main);
+     background-color: white;
+     color: gray;
+     margin: 0 0 0 0;
+     padding: 0 0 0 50px;
+     ;
+
+ }
+
+ #mainContent h1 {
+     font-family: 'Norse';
+     font-size: 30px;
+     margin-top: 0;
+     padding-top: 26px;
+ }
+
+ #footer {
+     height: var(--footer);
+     background: whitesmoke;
+     padding: 20px 0 0 50px;
+ }
+
+ .row1 {
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+     color: white;
+     width: 30%;
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+ }
+
+ .row2 {
+     color: white;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     width: 15%;
+     display: flex;
+     position: absolute;
+     flex-direction: column;
+     top: 410px;
+     right: 500px;
+     gap: 10px;
+ }
+
+ Button {
+     width: 160px;
+     height: 40px;
+     background-color: #596D48;
+     color: white;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     font-size: 18px;
+     border: 1px solid #596D48;
+     border-radius: 5px;
+ }
+
+ Button:hover {
+     background-color: #596D48;
+     color: white;
+     border: 1px solid #596D48;
+     cursor: pointer;
+     width: 170px;
+     height: 50px;
+ }
+
+ label {
+     color: gray;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ }
+
+ input {
+
+     border: 1px solid gray;
+     border-radius: 5px;
+     padding: 5px;
+ }
+
+ input:invalid {
+     border: 1px solid red;
+ }
+
+ input:focus {
+     border: 1px solid blue;
+     box-shadow: sub;
+ }
